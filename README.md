@@ -1,5 +1,7 @@
 # poster_teaching_conference_20251113
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/poster_teaching_conference_20251113/).
+
 Poster for the teaching conference of 2025-11-13
 
 ## Size
